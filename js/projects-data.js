@@ -1,4 +1,18 @@
 const projectsData = [
+    {
+        id: 10,
+        title: "Nexo",
+        description: {
+            es: "Software ERP",
+            en: "ERP Software"
+        },
+        tech: ["Next.js", "React", "Tailwind CSS", "Supabase"],
+        link: "#",
+        images: [
+            "assets/projects/ERP/1.png"
+        ],
+        status: { es: "Completado", en: "Completed" }
+    },
 {
         id: 9,
         title: "Rima",
@@ -13,7 +27,7 @@ const projectsData = [
             "assets/projects/rima/2.png",
             "assets/projects/rima/3.png"
         ],
-        status: { es: "En construcción", en: "in progress" }
+        status: { es: "Completado", en: "Completed" }
     },
     {
         id: 8,

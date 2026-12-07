@@ -5,7 +5,7 @@ window.chat_knowledge_data = [
   },
   {
     "keywords": ["proyecto", "trabajo", "hecho", "portfolio", "portafolio", "proyectos"],
-    "response": "He desarrollado 9 proyectos: CLZip (compresión), Controlalo (finanzas PyQt6), Presupuestalo (cotizaciones), ComparaCL (scraper hardware), Conver6 (conversor multimedia), MouseHub (emulador G Hub), Lira Converter (divisas Ionic), Temp Converter (temperatura Ionic) y Rima (sintetizador Rust/Next.js)."
+    "response": "He desarrollado 10 proyectos: CLZip (compresión), Controlalo (finanzas PyQt6), Presupuestalo (cotizaciones), ComparaCL (scraper hardware), Conver6 (conversor multimedia), MouseHub (emulador G Hub), Lira Converter (divisas Ionic), Temp Converter (temperatura Ionic), Rima (sintetizador Rust/Next.js) y Nexo (software ERP)."
   },
   {
     "keywords": ["clzip", "compresion", "compresión", "archivador", "peaZip"],
@@ -37,10 +37,13 @@ window.chat_knowledge_data = [
   },
   {
     "keywords": ["rima", "sintetizador", "wavetable", "rust", "nextjs", "react", "supabase", "musica", "música", "urbana"],
-    "response": "Rima es un sintetizador wavetable para música urbana (en construcción). Tech: Rust, Next.js, React, Tailwind, Supabase, Python/Flask backend."
+    "response": "Rima es un sintetizador wavetable para música urbana. Tech: Rust, Next.js, React, Tailwind, Supabase, Python/Flask backend."
   },
   {
-    "keywords": ["tecnologia", "tecnologías", "stack", "herramientas", "skills", "lenguajes", "que sabes", "qué sabes"],
+    "keywords": ["nexo", "erp", "software", "nextjs", "react", "supabase", "tailwind"],
+    "response": "Nexo es un software ERP. Tech: Next.js, React, Tailwind CSS, Supabase."
+  },
+  {
     "response": "Backend: Python, PyQt6/PySide6, Flask, Django, SQL, APIs REST. Frontend/Mobile: Ionic, Vue.js, TypeScript, JS ES6+, HTML5, CSS3. IA: Gemini, Claude, DeepSeek. DevOps: GitHub Actions, CI/CD, Git, arquitectura por capas. Seguridad: AES-256, SHA-256, I18n."
   },
   {

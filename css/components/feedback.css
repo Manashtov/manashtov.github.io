@@ -33,7 +33,7 @@
 .scroll-top-btn {
     position: fixed;
     bottom: 20px;
-    right: 20px;
+    left: 20px;
     width: 46px;
     height: 46px;
     border-radius: 50%;

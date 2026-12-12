@@ -60,10 +60,10 @@ document.addEventListener('DOMContentLoaded', () => {
             return {
                 x: Math.random() * width,
                 y: Math.random() * height,
-                radius: Math.random() * 2.6 + 1,
-                speedY: Math.random() * 0.9 + 0.35,
-                speedX: Math.random() * 0.6 - 0.3,
-                opacity: Math.random() * 0.55 + 0.25,
+                radius: Math.random() * 3.2 + 0.8,
+                speedY: Math.random() * 1.1 + 0.4,
+                speedX: Math.random() * 0.8 - 0.4,
+                opacity: Math.random() * 0.6 + 0.3,
                 swing: Math.random() * Math.PI * 2,
                 swingSpeed: Math.random() * 0.02 + 0.005
             };
@@ -96,14 +96,11 @@ document.addEventListener('DOMContentLoaded', () => {
                 if (f.x < -5) f.x = width + 5;
 
                 ctx.beginPath();
-                ctx.arc(f.x, f.y, f.radius, 0, Math.PI * 2);
-
-                if (isLight) {
-                    ctx.fillStyle = `rgba(51, 153, 255, ${f.opacity * 0.75})`;
-                } else {
-                    ctx.fillStyle = `rgba(227, 242, 253, ${f.opacity})`;
-                }
-
+                const gradient = ctx.createRadialGradient(f.x, f.y, 0, f.x, f.y, f.radius * 2.2);
+                gradient.addColorStop(0, isLight ? `rgba(51, 153, 255, ${f.opacity})` : `rgba(227, 242, 253, ${f.opacity})`);
+                gradient.addColorStop(1, isLight ? `rgba(51, 153, 255, 0)` : `rgba(227, 242, 253, 0)`);
+                ctx.fillStyle = gradient;
+                ctx.arc(f.x, f.y, f.radius * 2.2, 0, Math.PI * 2);
                 ctx.fill();
             }
 

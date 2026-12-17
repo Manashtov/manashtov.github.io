@@ -6,7 +6,7 @@ const projectsData = [
             es: "Software ERP",
             en: "ERP Software"
         },
-        tech: ["Next.js", "React", "Tailwind CSS", "Supabase"],
+        tech: ["Next.js", "React", "Tailwind CSS", "Supabase", "PostgreSQL", "Typescript", "Node.js"],
         link: "#",
         images: [
             "assets/projects/ERP/1.png"
@@ -20,7 +20,7 @@ const projectsData = [
             es: "Sintetizador wavetable centrado en la música urbana",
             en: "Wavetable Synthesizer for Urban Music"
         },
-        tech: ["Rust", "Next.js", "React", "Tailwind CSS", "Supabase", "Python", "Flask"],
+        tech: ["Rust", "Next.js", "React", "Tailwind CSS", "Supabase", "Python", "Flask", "Typescript", "Node.js"],
         link: "#",
         images: [
             "assets/projects/rima/1.png",
@@ -36,7 +36,7 @@ const projectsData = [
             es: "Sistema de gestión financiera de escritorio para registrar, visualizar y controlar ingresos, gastos y transacciones recurrentes de una pyme. Incluye paneles financieros interactivos, seguimiento por categorías personalizables y respaldos cifrados.",
             en: "Desktop financial management system to record, visualise, and control income, expenses, and recurring transactions for SMEs. Features interactive financial dashboards, customisable category tracking, and encrypted backups."
         },
-        tech: ["Python", "PyQt6", "QtAwesome", "AES-256", "SQLite"],
+        tech: ["Python", "PyQt6", "SQLite"],
         link: "#",
         images: [
             "assets/projects/controlalo/1.png",
@@ -136,7 +136,7 @@ const projectsData = [
             es: "Aplicación móvil de conversión de divisas en tiempo real. Se integra con la API REST de ExchangeRate-API para mantener los valores actualizados.",
             en: "Real-time currency conversion mobile app. Integrates with ExchangeRate-API REST service to keep values updated."
         },
-        tech: ["Ionic", "Vue.js", "TypeScript", "REST API", "JSON"],
+        tech: ["Ionic", "Vue.js", "TypeScript", "REST API", "JSON", "Node.js"],
         link: "#",
         images: [
             "assets/projects/lira/lira 1.jpeg",
